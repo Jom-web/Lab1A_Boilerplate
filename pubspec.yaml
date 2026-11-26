@@ -22,6 +22,8 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/Ibrahim.jpg
+    - assets/Micheal.jpg
     - assets/icons/
     - assets/images/
   # Fonts are optional. The font files are NOT included in this

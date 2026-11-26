@@ -14,6 +14,7 @@ class Post {
     required this.text,
     required this.likes,
     this.imageAsset,
+    this.avatarAsset,
   });
 
   final String authorName;
@@ -21,6 +22,7 @@ class Post {
   final String text;
   int likes;
   final String? imageAsset;
+  final String? avatarAsset;
 }
 
 class NewsFeedScreen extends StatefulWidget {
@@ -38,6 +40,7 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       text: 'Hello Kumusta Kayo!',
       likes: 100,
       imageAsset: null,
+      avatarAsset: 'assets/Ibrahim.jpg',
     ),
     Post(
       authorName: "Dave Calleja",
@@ -48,6 +51,7 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       // or change this path to your own image. If the file is missing,
       // the card shows a grey placeholder instead of crashing.
       imageAsset: 'assets/images/download.jpg',
+      avatarAsset: 'assets/Micheal.jpg',
     ),
   ];
 
@@ -69,6 +73,7 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
           text: post.text,
           likes: post.likes,
           imageAsset: post.imageAsset,
+          avatarAsset: post.avatarAsset,
           onLike: () => _likePost(index),
         );
       },
