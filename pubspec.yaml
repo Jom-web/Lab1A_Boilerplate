@@ -1,5 +1,5 @@
-name: surname_mobprog
-description: "A new Flutter project."
+name: despogado_mobprog
+description: "DespogadoConnect Social Media App"
 publish_to: 'none'
 version: 0.1.0
 
@@ -9,11 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  # TODO: Replace 'surname' in the name above with your own surname.
-  # Example: name: castaneda_mobprog
   flutter_screenutil: ^5.9.3
   provider: ^6.1.5
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -26,13 +25,3 @@ flutter:
     - assets/Micheal.jpg
     - assets/icons/
     - assets/images/
-  # Fonts are optional. The font files are NOT included in this
-  # boilerplate, so this block is commented out. To use them, add
-  # your font files to assets/fonts/ and uncomment these lines.
-  # fonts:
-  #   - family: Klavika
-  #     fonts:
-  #       - asset: assets/fonts/KlavikaBoldBold.otf
-  #   - family: Frutiger
-  #     fonts:
-  #       - asset: assets/fonts/FrutigerLTStd-Roman.otf

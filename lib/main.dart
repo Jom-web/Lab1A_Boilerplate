@@ -1,12 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'constants.dart';
 import 'screens/home_screen.dart';
 import 'screens/newsfeed_screen.dart';
 
-// App entry.
-// TODO: In pubspec.yaml, replace 'surname' with your own surname
-// (name: surname_mobprog). The folder name is surname_mobprog.
+// App entry for DespogadoConnect social media app.
 
 void main() {
   runApp(const MyApp());
@@ -25,9 +23,9 @@ class MyApp extends StatelessWidget {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
           scrollBehavior: const _CleanScrollBehavior(),
-          title: 'Facebook',
+          title: 'DespogadoConnect',
           theme: ThemeData(
-            primaryColor: AppColors.facebookBlue,
+            primaryColor: AppColors.primary,
             scaffoldBackgroundColor: AppColors.background,
             appBarTheme: const AppBarTheme(
               backgroundColor: AppColors.white,
